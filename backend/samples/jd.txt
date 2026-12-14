@@ -1,0 +1,28 @@
+GenAI Backend Engineer (Intern / New Graduate)
+
+About the role
+You will build production backend services for LLM-powered products: retrieval-augmented generation (RAG),
+multi-agent workflows and real-time AI features. You will ship code that other engineers review and run in production,
+so we care about evidence that you have built and finished real things, not only coursework.
+
+Must have
+- Strong Python; comfortable writing clean, tested code
+- Building REST APIs with FastAPI or Flask
+- Hands-on LLM application experience: RAG pipelines, embeddings or vector search (e.g. FAISS), prompt design
+- Solid fundamentals: data structures and algorithms, OOP, DBMS, operating systems
+- Git and a public track record of original projects (GitHub)
+- Databases: SQL and/or MongoDB
+
+Nice to have
+- LangChain or LangGraph, or other multi-agent / tool-calling orchestration
+- Automated testing (pytest) and CI/CD (GitHub Actions, Jenkins)
+- Docker; cloud deployment on AWS or Azure
+- Real-time systems (WebSockets, streaming)
+- Fine-tuning or evaluation of models (LoRA, PyTorch, Hugging Face)
+- React or another frontend for internal tools
+- Internship or production experience; measurable impact stated with numbers
+
+What we look for
+- Projects whose GitHub repositories match what the resume claims (authored by the candidate, with real commit history)
+- Depth over keyword lists: what you built, how you evaluated it, what went wrong and how you fixed it
+- Clear communication

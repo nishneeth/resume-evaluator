@@ -1,0 +1,15 @@
+Backend / GenAI Engineer (Entry level)
+
+We are hiring recent graduates to build LLM-powered backend services.
+
+Requirements (must have):
+- Strong proficiency in Python
+- Experience with REST API design using FastAPI or Flask
+- Solid SQL fundamentals
+- Git and testing practices
+
+Nice to have:
+- LangChain or LangGraph experience
+- Docker and CI/CD
+- React for internal tools
+- Real projects on GitHub demonstrating original work
